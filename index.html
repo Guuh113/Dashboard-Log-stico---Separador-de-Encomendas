@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Logístico - Separador de Encomendas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="painel" class="dashboard painel-disponivel">
+        <header>
+            <h1>Baia de Separação</h1>
+            <p id="info-esteira">Esteira de Alimentação: <b class="txt-disponivel">ATIVA</b></p>
+        </header>
+
+        <main>
+            <div class="status-container">
+                <div id="contador" class="contador-digital">00/50</div>
+                <div id="status-texto" class="texto-status txt-disponivel">Espaço Disponível</div>
+                
+                <div class="barra-progresso-bg">
+                    <div id="barra-progresso" class="barra-progresso-fill"></div>
+                </div>
+            </div>
+
+            <div class="botoes-controle">
+                <button id="btn-add1" onclick="adicionarPacotes(1)">
+                    +1 Pacote
+                </button>
+                <button id="btn-add5" class="btn-lote" onclick="adicionarPacotes(5)">
+                    +5 (Lote)
+                </button>
+                <button id="btn-reset" class="btn-reset" onclick="despacharCarga()">
+                    🚚 Despachar Carga (Reset)
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
